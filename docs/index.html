@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MIND uses localized modeling errors to guide data synthesis and post-training for automated optimization modeling.">
+  <title>MIND | Automated Optimization Modeling</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="venue">Accepted at ICLR</p>
+      <h1>Automated Optimization Modeling via a Localizable Error-Driven Perspective</h1>
+      <p class="authors">Weiting Liu, Han Wu, Yufei Kuang, Xiongwei Han, Tao Zhong, Jianfeng Feng, and Wenlian Lu</p>
+      <nav aria-label="Project links">
+        <a href="https://arxiv.org/abs/2602.11164">Read the paper</a>
+        <a href="https://github.com/weiting24/MIND">GitHub</a>
+        <a href="#citation">Cite MIND</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>Overview</h2>
+      <p>Language models can translate natural-language descriptions into optimization models, but post-training faces two bottlenecks. Problems that target specific modeling errors are scarce, and difficult problems provide sparse rewards. MIND builds on the observation that an error can stay confined to one part of a mathematical model, such as a constraint, while other parts remain correct.</p>
+    </section>
+    <section>
+      <h2>From error analysis to training</h2>
+      <div class="method">
+        <article>
+          <h3>Localize modeling errors</h3>
+          <p>Identify the parts of a candidate model where errors occur.</p>
+        </article>
+        <article>
+          <h3>Synthesize targeted data</h3>
+          <p>Build a training corpus focused on the kinds of errors identified in model responses.</p>
+        </article>
+        <article>
+          <h3>Refine with DFPO</h3>
+          <p>Use Dynamic Supervised Fine-Tuning Policy Optimization to guide localized refinement on difficult problems.</p>
+        </article>
+      </div>
+    </section>
+    <section>
+      <h2>Evaluation</h2>
+      <p>The paper evaluates MIND on six benchmarks and reports improvements over the automated optimization modeling baselines it compares against.</p>
+    </section>
+    <section id="citation">
+      <h2>BibTeX</h2>
+      <pre><code>@article{liu2026mind,
+  title   = {Automated Optimization Modeling via a Localizable Error-Driven Perspective},
+  author  = {Liu, Weiting and Wu, Han and Kuang, Yufei and Han, Xiongwei and Zhong, Tao and Feng, Jianfeng and Lu, Wenlian},
+  journal = {arXiv preprint arXiv:2602.11164},
+  year    = {2026}
+}</code></pre>
+    </section>
+  </main>
+</body>
+</html>

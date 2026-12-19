@@ -9,8 +9,8 @@
 
 ## Timeline
 
-- [ICLR 2027] **MIND has been accepted at [ICLR 2027](https://openreview.net/forum?id=u5zgxuaTtH)!**
-- [2026/01/17] **We submitted the [MIND preprint](https://arxiv.org/abs/2602.11164) to arXiv.**
+- [2026/12/19] 🎉 **We announced that MIND was accepted at [ICLR 2027](https://openreview.net/forum?id=u5zgxuaTtH)!**
+- [2026/01/17] 📄 **We submitted the [MIND preprint](https://arxiv.org/abs/2602.11164) to arXiv.**
 
 ## Overview
 

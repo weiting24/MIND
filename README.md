@@ -1,7 +1,5 @@
 <h1 align="center">MIND: Automated Optimization Modeling via a Localizable Error-Driven Perspective</h1>
 
-<p align="center"><strong>ICLR 2027</strong></p>
-
 <p align="center">
   <a href="https://openreview.net/forum?id=u5zgxuaTtH"><img src="https://img.shields.io/badge/OpenReview-ICLR%202027-4054a1.svg" alt="OpenReview"></a>
   <a href="https://arxiv.org/abs/2602.11164"><img src="https://img.shields.io/badge/arXiv-2602.11164-b31b1b.svg" alt="arXiv"></a>

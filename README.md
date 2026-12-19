@@ -9,8 +9,6 @@
   <a href="https://huggingface.co/datasets/Elliote99/MIND-training-datasets"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-f5b700.svg" alt="Dataset"></a>
 </p>
 
-<p align="center">Weiting Liu, Han Wu, Yufei Kuang, Xiongwei Han, Tao Zhong, Jianfeng Feng, and Wenlian Lu</p>
-
 ## Timeline
 
 - **ICLR 2027** — MIND was accepted at ICLR 2027. [OpenReview](https://openreview.net/forum?id=u5zgxuaTtH)
@@ -75,4 +73,6 @@ The software in this repository is available under the [MIT License](LICENSE). M
 
 ## Star History
 
-[View stargazers on GitHub](https://github.com/weiting24/MIND/stargazers)
+[![Star History chart for weiting24/MIND](docs/assets/star-history.png)](https://github.com/weiting24/MIND/stargazers)
+
+*Snapshot as of 2026-12-19 UTC.*

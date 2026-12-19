@@ -3,10 +3,10 @@
 <p align="center"><strong>ICLR 2027</strong></p>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=u5zgxuaTtH">OpenReview</a> ·
-  <a href="https://arxiv.org/abs/2602.11164">arXiv</a> ·
-  <a href="https://huggingface.co/Elliote99/MIND-Qwen3-8B">Model</a> ·
-  <a href="https://huggingface.co/datasets/Elliote99/MIND-training-datasets">Training data</a>
+  <a href="https://openreview.net/forum?id=u5zgxuaTtH"><img src="https://img.shields.io/badge/OpenReview-ICLR%202027-4054a1.svg" alt="OpenReview"></a>
+  <a href="https://arxiv.org/abs/2602.11164"><img src="https://img.shields.io/badge/arXiv-2602.11164-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/Elliote99/MIND-Qwen3-8B"><img src="https://img.shields.io/badge/Model-Hugging%20Face-f5b700.svg" alt="Model"></a>
+  <a href="https://huggingface.co/datasets/Elliote99/MIND-training-datasets"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-f5b700.svg" alt="Dataset"></a>
 </p>
 
 <p align="center">Weiting Liu, Han Wu, Yufei Kuang, Xiongwei Han, Tao Zhong, Jianfeng Feng, and Wenlian Lu</p>

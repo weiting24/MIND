@@ -11,6 +11,11 @@
 
 <p align="center">Weiting Liu, Han Wu, Yufei Kuang, Xiongwei Han, Tao Zhong, Jianfeng Feng, and Wenlian Lu</p>
 
+## Timeline
+
+- **ICLR 2027** — MIND was accepted at ICLR 2027. [OpenReview](https://openreview.net/forum?id=u5zgxuaTtH)
+- **2026-01-17** — The MIND preprint was first submitted to arXiv. [arXiv](https://arxiv.org/abs/2602.11164)
+
 ## Overview
 
 MIND is an error-driven framework for training language models to translate natural-language optimization problems into mathematical models. It uses localized modeling errors to guide training-data synthesis and post-training.
@@ -63,3 +68,7 @@ An asterisk marks results from the original paper or a reproduction. A dash indi
   url     = {https://openreview.net/forum?id=u5zgxuaTtH}
 }
 ```
+
+## Star History
+
+[View stargazers on GitHub](https://github.com/weiting24/MIND/stargazers)

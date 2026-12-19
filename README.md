@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.fudan.edu.cn/"><img src="docs/assets/affiliations/fudan.png" width="80" alt="Fudan University" title="Fudan University" align="middle"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.noahlab.com.hk/"><img src="docs/assets/affiliations/noahs-ark-lab.png" width="80" alt="Huawei Noah’s Ark Lab" title="Huawei Noah’s Ark Lab" align="middle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.noahlab.com.hk/"><img src="docs/assets/affiliations/noahs-ark-lab.png" width="124" alt="Huawei Noah’s Ark Lab" title="Huawei Noah’s Ark Lab" align="middle"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.ustc.edu.cn/"><img src="docs/assets/affiliations/ustc.png" width="80" alt="University of Science and Technology of China" title="University of Science and Technology of China" align="middle"></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.jihualab.ac.cn/"><img src="docs/assets/affiliations/jihua.png" width="174" alt="Ji Hua Laboratory" title="Ji Hua Laboratory" align="middle"></a>
 </p>
@@ -22,15 +22,6 @@
 ## Overview
 
 MIND is an error-driven framework for training language models to translate natural-language optimization problems into mathematical models. It uses localized modeling errors to guide training-data synthesis and post-training.
-
-## Model and training data
-
-- [MIND-Qwen3-8B](https://huggingface.co/Elliote99/MIND-Qwen3-8B)
-- [MIND training dataset](https://huggingface.co/datasets/Elliote99/MIND-training-datasets)
-
-## Code release
-
-Code and reproduction instructions are forthcoming.
 
 ## Benchmark results
 

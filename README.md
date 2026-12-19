@@ -69,6 +69,10 @@ An asterisk marks results from the original paper or a reproduction. A dash indi
 }
 ```
 
+## License
+
+The software in this repository is available under the [MIT License](LICENSE). Model weights and training data are governed by the terms on their respective Hugging Face repositories.
+
 ## Star History
 
 [View stargazers on GitHub](https://github.com/weiting24/MIND/stargazers)

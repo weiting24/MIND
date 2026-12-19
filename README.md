@@ -27,31 +27,33 @@ Code and reproduction instructions are forthcoming.
 
 ## Benchmark results
 
-Table 1. Zero-shot Pass@1 with greedy decoding across six benchmarks.
+**Table 1.** Performance comparison on six benchmarks (Pass@1 ↑). [OpenReview](https://openreview.net/forum?id=u5zgxuaTtH)
 
-| Model | NL4Opt | IndustryOR | EasyLP | ComplexLP | OptMATH | OptiBench | Macro avg. |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-5.5 | 96.7% | 61.0% | 94.4% | 91.6% | 53.0% | 68.9% | 77.6% |
-| Claude-Opus-4.7 | 85.3% | 60.0% | 83.8% | 77.3% | 54.2% | 59.1% | 70.0% |
-| Deepseek-V3\* | 95.9% | 37.0% | 88.3% | 50.2% | 44.0% | 71.6% | 64.5% |
-| Deepseek-R1\* | 82.4% | 45.0% | 87.2% | 67.9% | 40.4% | 66.4% | 61.9% |
-| Qwen2.5-7B-Instruct | 89.0% | 27.0% | 89.4% | 31.5% | 3.0% | 53.2% | 48.9% |
-| Qwen3-8B | 72.2% | 17.0% | 76.8% | 17.2% | 7.2% | 36.5% | 37.8% |
-| Autoformulator\* | 92.6% | 48.0% | - | 62.3% | - | - | - |
-| Chain-of-Experts\* | 64.2% | - | - | 40.2% | - | - | - |
-| OptiMUS\* | 78.8% | 31.0% | 77.0% | 43.6% | 20.2% | 45.8% | 49.4% |
-| ORLM-Llama3-8B\* | 85.7% | 24.0% | 82.3% | 37.4% | 2.6% | 51.1% | 47.2% |
-| Step-Opt-Llama3-8B\* | 84.5% | 36.4% | 85.3% | 61.6% | - | - | - |
-| LLMOPT-Qwen2.5-14B\* | 80.3% | 29.0% | 89.5% | 44.1% | 12.5% | 53.8% | 51.1% |
-| OptMATH-Qwen2.5-7B\* | 94.7% | 20.0% | 86.5% | 51.2% | 24.4% | 57.9% | 55.8% |
-| OptMATH-Qwen2.5-32B\* | 95.9% | 31.0% | 89.9% | 54.1% | 34.7% | 66.1% | 62.0% |
-| SIRL-Qwen2.5-7B\* | 96.3% | 38.0% | 91.7% | 51.7% | 30.5% | 58.0% | 61.0% |
-| SIRL-Qwen2.5-32B\* | 98.0% | 48.0% | 94.6% | 61.1% | 45.8% | 67.4% | 69.2% |
-| StepORLM-Qwen3-8B | 89.8% | 40.0% | 89.9% | 52.2% | 14.5% | 56.5% | 57.2% |
-| **MIND-Qwen2.5-7B** | 96.7% | 38.0% | 92.2% | 60.1% | 36.7% | 56.7% | 63.4% |
-| **MIND-Qwen3-8B** | 95.1% | 52.0% | 92.7% | 76.8% | 41.0% | 62.1% | 70.0% |
+| Category | Methods | NL4Opt | IndustryOR | EasyLP | ComplexLP | OptMATH | OptiBench | Macro AVG |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Proprietary** | GPT-5.5 | 96.7% | 61.0% | 94.4% | 91.6% | 53.0% | 68.9% | 77.6% |
+| | Claude-Opus-4.7 | 85.3% | 60.0% | 83.8% | 77.3% | 54.2% | 59.1% | 70.0% |
+| **Open-Source** | Deepseek-V3\* | 95.9% | 37.0% | 88.3% | 50.2% | 44.0% | 71.6% | 64.5% |
+| | Deepseek-R1\* | 82.4% | 45.0% | 87.2% | 67.9% | 40.4% | 66.4% | 61.9% |
+| | Qwen2.5-7B-Instruct | 89.0% | 27.0% | 89.4% | 31.5% | 3.0% | 53.2% | 48.9% |
+| | Qwen3-8B | 72.2% | 17.0% | 76.8% | 17.2% | 7.2% | 36.5% | 37.8% |
+| **TTS-based** | Autoformulator\* | 92.6% | 48.0% | - | 62.3% | - | - | - |
+| | Chain-of-Experts\* | 64.2% | - | - | 40.2% | - | - | - |
+| | OptiMUS\* | 78.8% | 31.0% | 77.0% | 43.6% | 20.2% | 45.8% | 49.4% |
+| **Fine-Tuning** | ORLM-Llama3-8B\* | 85.7% | 24.0% | 82.3% | 37.4% | 2.6% | 51.1% | 47.2% |
+| | Step-Opt-Llama3-8B\* | 84.5% | 36.4% | 85.3% | 61.6% | - | - | - |
+| | LLMOPT-Qwen2.5-14B\* | 80.3% | 29.0% | 89.5% | 44.1% | 12.5% | 53.8% | 51.1% |
+| | OptMATH-Qwen2.5-7B\* | 94.7% | 20.0% | 86.5% | 51.2% | 24.4% | 57.9% | 55.8% |
+| | OptMATH-Qwen2.5-32B\* | 95.9% | 31.0% | 89.9% | 54.1% | 34.7% | 66.1% | 62.0% |
+| **RLVR** | SIRL-Qwen2.5-7B\* | 96.3% | 38.0% | 91.7% | 51.7% | 30.5% | 58.0% | 61.0% |
+| | SIRL-Qwen2.5-32B\* | 98.0% | 48.0% | 94.6% | 61.1% | 45.8% | 67.4% | 69.2% |
+| | StepORLM-Qwen3-8B | 89.8% | 40.0% | 89.9% | 52.2% | 14.5% | 56.5% | 57.2% |
+| **Ours** | **MIND-Qwen2.5-7B** | 96.7% | 38.0% | 92.2% | 60.1% | 36.7% | 56.7% | 63.4% |
+| | **MIND-Qwen3-8B** | 95.1% | 52.0% | 92.7% | 76.8% | 41.0% | 62.1% | 70.0% |
 
-An asterisk marks results from the original paper or a reproduction. A dash indicates an unreported result. StepORLM-Qwen3-8B was re-evaluated using an absolute objective error tolerance of 10⁻⁶ (default: 0.05).
+\* marks results taken from the original or reproduced papers. A dash indicates an unreported result.
+
+**Note.** StepORLM-Qwen3-8B is re-evaluated using the paper’s 10⁻⁶ criterion instead of its default 0.05 absolute error tolerance.
 
 ## Citation
 

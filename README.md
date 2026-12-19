@@ -73,6 +73,4 @@ The software in this repository is available under the [MIT License](LICENSE). M
 
 ## Star History
 
-[![Star History chart for weiting24/MIND](docs/assets/star-history.png)](https://github.com/weiting24/MIND/stargazers)
-
-*Snapshot as of 2026-12-19 UTC.*
+[![Star History Chart](https://api.star-history.com/svg?repos=weiting24/MIND&type=date&legend=top-left)](https://www.star-history.com/#weiting24/MIND&type=date&legend=top-left)

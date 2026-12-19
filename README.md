@@ -22,6 +22,11 @@
 ## Overview
 
 MIND is an error-driven framework for training language models to translate natural-language optimization problems into mathematical models. It uses localized modeling errors to guide training-data synthesis and post-training.
+<p align="center">
+  <a href="docs/assets/dfpo-overview.png"><img src="docs/assets/dfpo-overview.png" width="900" alt="DFPO post-training workflow with reinforcement learning and a dynamic supervised fine-tuning branch"></a>
+</p>
+<p align="center"><em>Figure 4 from the paper. DFPO activates supervised refinement when every rollout in a group is incorrect.</em></p>
+
 
 ## Benchmark results
 

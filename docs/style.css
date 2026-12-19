@@ -35,3 +35,21 @@ caption { text-align: left; padding-bottom: .75rem; }
 th, td { padding: .6rem .65rem; border-bottom: 1px solid #d6e0d7; white-space: nowrap; text-align: right; }
 th:first-child { text-align: left; }
 thead, tbody tr:last-child { background: #edf2e8; }
+
+header {
+  background: #edf3fb;
+  color: #17283f;
+  border-bottom: 1px solid #ced9e8;
+  text-align: center;
+}
+header h1 { max-width: 20ch; margin-inline: auto; }
+.venue, .authors { color: #375379; }
+nav { justify-content: center; }
+nav a { background: #fff; border-color: #aebfd4; border-radius: 2rem; }
+nav a:first-child, nav a:hover { background: #20436d; border-color: #20436d; color: #fff; }
+a:focus-visible, .table-scroll:focus-visible { outline-color: #315c91; }
+article { background: #eff4fa; border-color: #7695bc; }
+th[scope="row"] { text-align: left; }
+thead, tbody tr.ours { background: #e9f1fb; }
+tbody tr.ours { font-weight: 650; }
+.table-note { color: #435569; font-size: .9rem; }

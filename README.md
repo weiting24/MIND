@@ -67,10 +67,6 @@ An asterisk marks results from the original paper or a reproduction. A dash indi
 }
 ```
 
-## License
-
-The software in this repository is available under the [MIT License](LICENSE). Model weights and training data are governed by the terms on their respective Hugging Face repositories.
-
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=weiting24/MIND&type=date&legend=top-left)](https://www.star-history.com/#weiting24/MIND&type=date&legend=top-left)

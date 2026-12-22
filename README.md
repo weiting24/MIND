@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.fudan.edu.cn/"><img src="docs/assets/affiliations/fudan.png" width="96" alt="Fudan University" title="Fudan University" align="middle"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.noahlab.com.hk/"><img src="docs/assets/affiliations/noahs-ark-symbol.png" width="105" alt="Noah’s Ark Lab" title="Noah’s Ark Lab" align="middle"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.ustc.edu.cn/"><img src="docs/assets/affiliations/ustc.png" width="96" alt="University of Science and Technology of China" title="University of Science and Technology of China" align="middle"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.jihualab.ac.cn/"><img src="docs/assets/affiliations/jihua.png" width="209" alt="Ji Hua Laboratory" title="Ji Hua Laboratory" align="middle"></a>
+  <a href="https://www.fudan.edu.cn/"><img src="assets/affiliations/fudan.png" width="96" alt="Fudan University" title="Fudan University" align="middle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.noahlab.com.hk/"><img src="assets/affiliations/noahs-ark-symbol.png" width="105" alt="Noah’s Ark Lab" title="Noah’s Ark Lab" align="middle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.ustc.edu.cn/"><img src="assets/affiliations/ustc.png" width="96" alt="University of Science and Technology of China" title="University of Science and Technology of China" align="middle"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.jihualab.ac.cn/"><img src="assets/affiliations/jihua.png" width="209" alt="Ji Hua Laboratory" title="Ji Hua Laboratory" align="middle"></a>
 </p>
 
 ## Timeline
@@ -27,7 +27,7 @@ MIND is an error-driven framework for training language models to translate natu
 Across six benchmarks, MIND improves Qwen3-8B’s macro-average Pass@1 from **37.8% to 70.0%**, a gain of **32.2 percentage points**.
 
 <p align="center">
-  <a href="docs/assets/dfpo-overview.png"><img src="docs/assets/dfpo-overview.png" width="900" alt="DFPO post-training workflow with reinforcement learning and a dynamic supervised fine-tuning branch"></a>
+  <a href="assets/dfpo-overview.png"><img src="assets/dfpo-overview.png" width="900" alt="DFPO post-training workflow with reinforcement learning and a dynamic supervised fine-tuning branch"></a>
 </p>
 <p align="center"><em>Figure 4 from the paper. DFPO activates supervised refinement when every rollout in a group is incorrect.</em></p>
 
